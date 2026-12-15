@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090506">
+  <title>Dark Night 18+</title>
+  <style>
+    :root{--bg:#090506;--panel:#16090d;--red:#ff1744;--red2:#9f1239;--text:#fff2f4;--muted:#d2aeb6}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;color:var(--text);font-family:Arial,"Noto Sans Bengali",sans-serif;background:radial-gradient(ellipse at 50% -10%,#57101f 0,#210910 35%,#090506 75%);overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(135deg,transparent 48%,#ff1744 49%,transparent 50%);background-size:38px 38px}
+    .age-strip{padding:10px 14px;text-align:center;background:#21070e;border-bottom:1px solid #7f1d35;color:#ffb3c1;font-size:12px;letter-spacing:2px;font-weight:800}
+    .age-strip strong{display:inline-block;margin-right:7px;padding:3px 7px;border:1px solid var(--red);border-radius:5px;color:#fff;background:#b10e32}
+    header{text-align:center;padding:44px 16px 24px}
+    .mark{display:inline-flex;align-items:center;justify-content:center;width:78px;height:78px;border:2px solid var(--red);border-radius:50%;font-size:27px;font-weight:900;color:#fff;box-shadow:0 0 18px #ff174488,inset 0 0 18px #ff174433;margin-bottom:14px}
+    h1{margin:0 0 9px;font-size:clamp(32px,7vw,48px);letter-spacing:2px;text-shadow:0 0 16px #ff1744aa}
+    header p{margin:0;color:var(--muted);line-height:1.6}
+    .notice{width:min(92%,720px);margin:0 auto 22px;padding:13px 16px;text-align:center;border:1px solid #8d1a38;border-radius:12px;background:#1b080e;color:#ffc4ce;font-size:13px}
+    main{width:min(100% - 28px,720px);margin:18px auto 56px}
+    .link-card{display:block;position:relative;margin:15px 0;padding:20px 20px 18px;border:1px solid #8f1738;border-radius:16px;background:linear-gradient(145deg,#260b13,#12070a);color:var(--text);text-decoration:none;box-shadow:0 8px 26px #0008,0 0 14px #ff17441a;transition:transform .18s,border-color .18s,box-shadow .18s}
+    .link-card:hover{transform:translateY(-3px);border-color:#ff5575;box-shadow:0 10px 30px #000a,0 0 22px #ff174455}
+    .link-card h2{margin:0 0 7px;font-size:20px}
+    .link-card p{margin:0;color:var(--muted);line-height:1.6}
+    .visit{display:inline-block;margin-top:14px;padding:9px 16px;border-radius:999px;background:linear-gradient(90deg,#b10e32,#ff1744);color:white;font-weight:800;font-size:13px;box-shadow:0 0 14px #ff174455}
+    footer{text-align:center;color:#a9858d;padding:0 16px 28px;font-size:12px}
+    .age-overlay{position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;padding:18px;background:#050203ee}
+    .age-box{width:min(100%,420px);padding:30px 23px;text-align:center;border:1px solid #ff1744;border-radius:18px;background:linear-gradient(145deg,#290b14,#100609);box-shadow:0 0 35px #ff174455}
+    .age-icon{font-size:42px;font-weight:900;color:#ff4569;text-shadow:0 0 18px #ff1744}
+    .age-box h2{margin:10px 0;font-size:25px}
+    .age-box p{color:#e4bbc4;line-height:1.55;font-size:14px}
+    .age-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+    .age-actions button{border:0;border-radius:999px;padding:12px 18px;font-weight:800;cursor:pointer}
+    #enterSite{background:linear-gradient(90deg,#b10e32,#ff1744);color:white}
+    #leaveSite{background:#32131c;color:#ffdce3;border:1px solid #8f1738}
+    .ad-overlay{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:18px;background:#000c}
+    .ad-box{position:relative;width:min(100%,440px);min-height:220px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:38px 24px 24px;text-align:center;color:#fff0f3;background:linear-gradient(145deg,#310c17,#100609);border:1px solid #ff1744;border-radius:18px;box-shadow:0 0 35px #ff174455}
+    .ad-box h2{margin:0;font-size:25px}.ad-box p{margin:0;line-height:1.5;color:#e7c0c9}
+    .ad-visit{display:inline-block;padding:11px 20px;border-radius:999px;color:white;background:#d4143d;text-decoration:none;font-weight:800}
+    .close-ad{position:absolute;top:8px;right:10px;width:34px;height:34px;border:1px solid #8f1738;border-radius:50%;background:#2b0b14;color:white;font-size:25px;line-height:1;cursor:pointer}
+    .ad-label{position:absolute;top:13px;left:16px;color:#e8a9b6;font-size:11px;letter-spacing:1px}
+  </style>
+</head>
+<body>
+  <div class="age-strip"><strong>18+</strong> ADULTS ONLY · PLEASE VIEW RESPONSIBLY</div>
+  <header>
+    <div class="mark">18+</div>
+    <h1 id="siteTitle">DARK NIGHT 18+</h1>
+    <p id="siteSubtitle">প্রাপ্তবয়স্কদের জন্য নির্ধারিত লিংক পেজ</p>
+  </header>
+  <div class="notice">এই ওয়েবসাইটটি শুধুমাত্র ১৮ বছর বা তার বেশি বয়সীদের জন্য। প্রবেশের আগে বয়স নিশ্চিত করুন।</div>
+  <main id="linkList"></main>
+  <footer>© <span id="year"></span> <span id="footerName">Dark Night 18+</span> · 18+ ONLY</footer>
+
+  <div class="age-overlay" id="ageOverlay" role="dialog" aria-modal="true" aria-label="বয়স নিশ্চিত করুন">
+    <div class="age-box">
+      <div class="age-icon">18+</div>
+      <h2>আপনার বয়স কি ১৮ বছর বা বেশি?</h2>
+      <p>এই ওয়েবসাইটে প্রবেশ করে আপনি নিশ্চিত করছেন যে আপনার বয়স কমপক্ষে ১৮ বছর এবং আপনার এলাকার আইন অনুযায়ী এই ধরনের কনটেন্ট দেখা বৈধ।</p>
+      <div class="age-actions">
+        <button id="enterSite">হ্যাঁ, আমার বয়স ১৮+</button>
+        <button id="leaveSite">না, বের হয়ে যান</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-overlay" id="adOverlay" role="dialog" aria-modal="true" aria-label="Advertisement">
+    <div class="ad-box">
+      <span class="ad-label">18+ ADVERTISEMENT</span>
+      <button class="close-ad" id="closeAd" aria-label="বিজ্ঞাপন বন্ধ করুন">×</button>
+      <h2 id="popupTitle">বিশেষ বিজ্ঞাপন</h2>
+      <p id="popupDescription">বিজ্ঞাপনের বিবরণ এখানে দেখানো হবে।</p>
+      <a class="ad-visit" id="popupLink" href="#" target="_blank" rel="noopener noreferrer">বিস্তারিত দেখুন</a>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script>
+    const settings = window.SITE_CONFIG;
+    document.title = settings.siteTitle;
+    document.getElementById('siteTitle').textContent = settings.siteTitle;
+    document.getElementById('siteSubtitle').textContent = settings.siteSubtitle;
+    document.getElementById('footerName').textContent = settings.siteTitle;
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const list = document.getElementById('linkList');
+    settings.links.forEach(item => {
+      const card = document.createElement('a');
+      card.className = 'link-card';
+      card.href = item.url;
+      card.target = '_blank';
+      card.rel = 'noopener noreferrer';
+      const heading = document.createElement('h2');
+      heading.textContent = item.title;
+      const description = document.createElement('p');
+      description.textContent = item.description;
+      const visit = document.createElement('span');
+      visit.className = 'visit';
+      visit.textContent = '18+ প্রবেশ করুন →';
+      card.append(heading, description, visit);
+      list.appendChild(card);
+    });
+
+    const ageOverlay = document.getElementById('ageOverlay');
+    document.getElementById('enterSite').addEventListener('click', () => {
+      ageOverlay.style.display = 'none';
+      schedulePopup();
+    });
+    document.getElementById('leaveSite').addEventListener('click', () => {
+      window.location.href = 'https://www.google.com/';
+    });
+
+    const overlay = document.getElementById('adOverlay');
+    document.getElementById('popupTitle').textContent = settings.popupAd.title;
+    document.getElementById('popupDescription').textContent = settings.popupAd.description;
+    const popupLink = document.getElementById('popupLink');
+    popupLink.href = settings.popupAd.url;
+    popupLink.textContent = settings.popupAd.buttonText || 'বিস্তারিত দেখুন';
+    let adTimer;
+    function showPopupAd(){ overlay.style.display = 'flex'; }
+    function closePopupAd(){
+      overlay.style.display = 'none';
+      clearTimeout(adTimer);
+      adTimer = setTimeout(showPopupAd, settings.popupAd.intervalSeconds * 1000);
+    }
+    function schedulePopup(){
+      adTimer = setTimeout(showPopupAd, settings.popupAd.firstDelaySeconds * 1000);
+    }
+    document.getElementById('closeAd').addEventListener('click', closePopupAd);
+    overlay.addEventListener('click', event => {
+      if(event.target === overlay) closePopupAd();
+    });
+  </script>
+</body>
+</html>
