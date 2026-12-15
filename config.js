@@ -4,12 +4,12 @@ window.SITE_CONFIG = {
   siteTitle: "Dark Night",
   siteSubtitle: "আপনার প্রয়োজনীয় লিংকগুলো এক জায়গায়",
 
-  topAd: {
-    text: "⚡ SPECIAL OFFER — এখানে ক্লিক করুন",
-    url: "https://auctionr.org/4/09b53864e7dc68d5554e724f836c24e5"
-  },
+  topAd.href = settings.topAd.url;
+const adText = document.createElement('span');
+adText.textContent = settings.topAd.text;
+topAd.appendChild(adText);
 
-  links: [
+  links: [https://auctionr.org/4/99a14da8db00474a2994ae9770617e0b
     {
       title: "প্রথম লিংকের নাম",
       description: "Today's best video ",
