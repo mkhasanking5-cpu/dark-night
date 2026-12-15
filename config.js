@@ -18,8 +18,8 @@ window.SITE_CONFIG = {
       url: "https://auctionr.org/4/99a14da8db00474a2994ae9770617e0b"
     },
     {
-      title: "Telegram Channel 18+",
-      description: "আমাদের Telegram Channel-এ যোগ দিন।",
+      title: "Telegram Backup Channel ",
+      description: " সব সময় নতুন আপডেটের জন্য আমাদের Telegram Channel-এ যোগ দিন।",
       url: "https://t.me/+18Twi3-dsdlkMjdl"
     }
   ],
