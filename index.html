@@ -9,7 +9,35 @@
     :root { --bg:#050914; --panel:#07172d; --text:#eef4ff; --muted:#aab8ce; --accent:#00c8ff; }
     * { box-sizing:border-box; }
     body { margin:0; min-height:100vh; background:radial-gradient(circle at top,#071d3d 0,#050914 48%); color:var(--text); font-family:Arial,"Noto Sans Bengali",sans-serif; }
-    .top-ad { display:block; width:min(100% - 24px,980px); margin:12px auto 0; padding:15px 18px; text-align:center; color:#ffffff; background:linear-gradient(90deg,#00c8ff,#2563eb); border-radius:12px; text-decoration:none; font-weight:800; box-shadow:0 8px 25px #0005; }
+
+    /* Fixed-to-top scrolling advertisement */
+    .top-ad {
+      position:sticky;
+      top:0;
+      z-index:1000;
+      display:block;
+      width:100%;
+      margin:0;
+      padding:18px 0;
+      overflow:hidden;
+      white-space:nowrap;
+      color:#ffffff;
+      background:linear-gradient(90deg,#00c8ff,#2563eb);
+      text-decoration:none;
+      font-weight:800;
+      font-size:19px;
+      box-shadow:0 8px 25px #0005;
+    }
+    .top-ad span {
+      display:inline-block;
+      padding-left:100%;
+      animation:ad-scroll 12s linear infinite;
+    }
+    @keyframes ad-scroll {
+      from { transform:translateX(0); }
+      to { transform:translateX(-100%); }
+    }
+
     header { text-align:center; padding:38px 16px 20px; }
     header h1 { margin:0 0 8px; font-size:clamp(28px,6vw,42px); }
     header p { margin:0; color:var(--muted); }
@@ -30,8 +58,7 @@
   </style>
 </head>
 <body>
-  <a class="top-ad" id="topAd" href="#" target="_blank" rel="noopener noreferrer">ADVERTISEMENT · উপরের বিজ্ঞাপন</a>
-
+  <a class="top-ad" id="topAd" href="#" target="_blank" rel="noopener noreferrer"><span>ADVERTISEMENT · উপরের বিজ্ঞাপন</span></a>
   <header>
     <h1 id="siteTitle">আমার প্রয়োজনীয় লিংক</h1>
     <p id="siteSubtitle">গুরুত্বপূর্ণ লিংক ও বিস্তারিত এখানে পাবেন</p>
@@ -39,7 +66,6 @@
 
   <main id="linkList"></main>
   <footer>© <span id="year"></span> <span id="footerName">Dark Night</span></footer>
-
   <div class="ad-overlay" id="adOverlay" role="dialog" aria-modal="true" aria-label="Advertisement">
     <div class="ad-box">
       <span class="ad-label">ADVERTISEMENT</span>
@@ -49,7 +75,6 @@
       <a class="ad-visit" id="popupLink" href="#" target="_blank" rel="noopener noreferrer">বিস্তারিত দেখুন</a>
     </div>
   </div>
-
   <script src="config.js"></script>
   <script>
     const settings = window.SITE_CONFIG;
@@ -61,7 +86,9 @@
 
     const topAd = document.getElementById('topAd');
     topAd.href = settings.topAd.url;
-    topAd.textContent = settings.topAd.text;
+    const adText = document.createElement('span');
+    adText.textContent = settings.topAd.text;
+    topAd.replaceChildren(adText);
 
     const list = document.getElementById('linkList');
     settings.links.forEach(item => {
@@ -88,7 +115,6 @@
     const popupLink = document.getElementById('popupLink');
     popupLink.href = settings.popupAd.url;
     popupLink.textContent = settings.popupAd.buttonText || 'বিস্তারিত দেখুন';
-
     let adTimer;
     function showPopupAd() {
       overlay.style.display = 'flex';
