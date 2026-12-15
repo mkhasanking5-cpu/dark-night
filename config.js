@@ -3,19 +3,19 @@ window.SITE_CONFIG = {
   siteSubtitle: "প্রাপ্তবয়স্কদের জন্য নির্ধারিত লিংক পেজ",
   links: [
     {
-      title: "18+ Link 1",
+      title: "18+  New video link for kids ",
       description: "প্রাপ্তবয়স্কদের জন্য নির্ধারিত লিংক। প্রবেশের আগে বয়স নিশ্চিত করুন।",
       url: "https://auctionr.org/4/91e0ca087b21c89a6e1fbfbdbad8e985"
     },
     {
-      title: "18+ Link 2",
+      title: "18+ Bangladeshi viral video link  2",
       description: "প্রাপ্তবয়স্কদের জন্য নির্ধারিত লিংক। প্রবেশের আগে বয়স নিশ্চিত করুন।",
-      url: "https://auctionr.org/4/99a14da8db00474a2994ae9770617e0b"
+      url: "https://auctionr.org/4/09b53864e7dc68d5554e724f836c24e5"
     },
     {
-      title: "18+ Link 3",
-      description: "এখানে আপনার তৃতীয় লিংক বসান।",
-      url: "https://example.com"
+      title: "18+ Domestic and foreign viral video links  3",
+      description: "প্রাপ্তবয়স্কদের জন্য নির্ধারিত লিংক। প্রবেশের আগে বয়স নিশ্চিত করুন।",
+      url: "https://auctionr.org/4/99a14da8db00474a2994ae9770617e0b"
     },
     {
       title: "Telegram Channel 18+",
