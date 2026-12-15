@@ -12,22 +12,22 @@ window.SITE_CONFIG = {
   // নিচের title, description এবং url নিজের মতো পরিবর্তন করুন।
   links: [
     {
-      title: "Link 1",
+      title: " 1 Bangladeshi viral video link ",
       description: "এখানে আপনার প্রথম লিংকের Description লিখুন। পরে config.js থেকে পরিবর্তন করতে পারবেন।",
       url: "https://auctionr.org/4/91e0ca087b21c89a6e1fbfbdbad8e985"
     },
     {
-      title: "Link 2",
+      title: " 2 New viral video link ",
       description: "এখানে আপনার দ্বিতীয় লিংকের Description লিখুন। পরে config.js থেকে পরিবর্তন করতে পারবেন।",
       url: "https://auctionr.org/4/99a14da8db00474a2994ae9770617e0b"
     },
     {
-      title: "Link 3",
+      title: " 3 New video link for kids ",
       description: "এখানে তৃতীয় লিংকের নাম, Description ও URL বসান।",
-      url: "https://example.com"
+      url: "https://auctionr.org/4/09b53864e7dc68d5554e724f836c24e5"
     },
     {
-      title: "Telegram Channel",
+      title: "Telegram Backup Channel",
       description: "আমাদের Telegram Channel-এ যোগ দিন।",
       url: "https://t.me/+18Twi3-dsdlkMjdl"
     }
