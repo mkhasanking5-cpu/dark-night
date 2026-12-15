@@ -12,18 +12,18 @@ window.SITE_CONFIG = {
   links: [
     {
       title: "প্রথম লিংকের নাম",
-      description: "প্রথম লিংকটি কী কাজে লাগে, তার বিস্তারিত এখানে লিখুন।",
-      url: "https://example.com"
+      description: "Today's best video ",
+      url: "https://auctionr.org/4/91e0ca087b21c89a6e1fbfbdbad8e985"
     },
     {
       title: "দ্বিতীয় লিংকের নাম",
-      description: "দ্বিতীয় লিংকটি কী কাজে লাগে, তার বিস্তারিত এখানে লিখুন।",
-      url: "https://example.com"
+      description: "Viral new video",
+      url: "https://auctionr.org/4/09b53864e7dc68d5554e724f836c24e5"
     },
     {
       title: "তৃতীয় লিংকের নাম",
-      description: "তৃতীয় লিংকটি কী কাজে লাগে, তার বিস্তারিত এখানে লিখুন।",
-      url: "https://example.com"
+      description: "New video of kids",
+      url: "https://auctionr.org/4/99a14da8db00474a2994ae9770617e0b"
     }
   ],
 
