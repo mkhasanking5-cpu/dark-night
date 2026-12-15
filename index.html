@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dark Night</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#2b0b18 0,#0b0a10 48%,#050508 100%);color:#fff;font-family:Arial,sans-serif}
+header{text-align:center;padding:38px 16px 20px}
+h1{margin:0;color:#ff3158;font-size:clamp(36px,9vw,58px);letter-spacing:3px;text-shadow:0 0 12px #ff1744,0 0 28px #a00028}
+header p{color:#d6c4ca;margin:10px 0 0;font-size:14px}
+main{width:min(760px,92%);margin:24px auto 50px}
+.notice{text-align:center;color:#ff9bad;font-size:12px;letter-spacing:1.5px;margin:18px 0 24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.link-card{display:flex;min-height:145px;align-items:center;justify-content:center;flex-direction:column;text-align:center;text-decoration:none;color:white;background:linear-gradient(145deg,#35101e,#15121b);border:1px solid #a51b40;border-radius:18px;padding:22px 14px;box-shadow:0 0 18px #e6003d22;transition:.2s}
+.link-card:hover{transform:translateY(-4px);box-shadow:0 0 26px #ff174466;border-color:#ff3158}
+.enter{font-size:clamp(34px,8vw,48px);font-weight:1000;letter-spacing:2px;color:#fff;text-shadow:0 0 8px #ff1744,0 0 20px #ff1744;margin-bottom:9px}
+.card-name{font-size:14px;color:#ff9bad;letter-spacing:1px}
+footer{text-align:center;color:#777;font-size:11px;padding:22px}
+.age-overlay{position:fixed;inset:0;background:#000e;display:flex;align-items:center;justify-content:center;padding:20px;z-index:10}
+.age-box{max-width:380px;width:100%;background:#171018;border:1px solid #ff3158;border-radius:18px;padding:28px;text-align:center;box-shadow:0 0 35px #ff174455}
+.age-box h2{font-size:34px;color:#ff3158;margin:0 0 10px}
+.age-box p{color:#ddd;line-height:1.5}
+.age-box button{background:#ff1744;color:white;border:0;border-radius:9px;padding:13px 24px;font-size:17px;font-weight:bold;margin:8px;cursor:pointer}
+.age-box button.no{background:#38313a}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.link-card{min-height:130px}}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="siteTitle">DARK NIGHT</h1>
+  <p id="siteSubtitle">Welcome to Dark Night</p>
+</header>
+<main>
+  <div class="notice">18+ CONTENT • ADULTS ONLY</div>
+  <section class="cards" id="linkCards"></section>
+</main>
+<footer>18+ only. Please follow the laws and platform rules in your region.</footer>
+
+<div class="age-overlay" id="ageGate">
+  <div class="age-box">
+    <h2>18+ ONLY</h2>
+    <p>This website is intended for adults aged 18 and over. Please confirm your age to continue.</p>
+    <button onclick="enterSite()">I AM 18+ • ENTER</button>
+    <button class="no" onclick="location.href='https://www.google.com'">EXIT</button>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script>
+document.getElementById("siteTitle").textContent = siteConfig.siteTitle || "DARK NIGHT";
+document.getElementById("siteSubtitle").textContent = siteConfig.siteSubtitle || "Welcome to Dark Night";
+const holder = document.getElementById("linkCards");
+(siteConfig.links || []).forEach((item) => {
+  const a = document.createElement("a");
+  a.className = "link-card";
+  a.href = item.url || "#";
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  const enter = document.createElement("div");
+  enter.className = "enter";
+  enter.textContent = item.buttonText || "18+ ENTER";
+  const name = document.createElement("div");
+  name.className = "card-name";
+  name.textContent = item.name || "OPEN LINK";
+  a.append(enter, name);
+  holder.appendChild(a);
+});
+function enterSite(){document.getElementById("ageGate").style.display="none";}
+</script>
+</body>
+</html>
